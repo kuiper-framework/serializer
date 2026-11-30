@@ -11,11 +11,13 @@
 
 declare(strict_types=1);
 
-namespace kuiper\serializer\fixtures;
+namespace kuiper\serializer;
 
-
-enum EnumGender: string
+/**
+ * 统一序列化器接口.
+ *
+ * 结合了 JSON 序列化和对象标准化功能
+ */
+interface SerializerInterface extends JsonSerializerInterface, NormalizerInterface
 {
-    case MALE = 'male';
-    case FEMALE = 'female';
 }
